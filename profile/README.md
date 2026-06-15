@@ -1,21 +1,41 @@
-For most of history, only a handful of people on a riverbank near the Ganga, in a circle in Athens, in a Sufi gathering in Konya ever had enough material security to seriously ask: *Who am I? What is actually going on?*
+# K4M2A
 
-That's changed. Capitalism, for all its flaws, did its job. In 1820, 94% of humanity lived in extreme poverty. Today it's under 10%. Billions of people now have enough that the survival process no longer dominates every waking moment.
+For most of history, only a small number of people had the material security, time, and community needed to seriously ask:
 
-And the predictable thing is happening. The question that was always running in the background, *Is this all there is?* is moving to the foreground. At scale. Not in monasteries. In offices, in homes, in 2 AM scrolling sessions.
+*Who am I? What is actually going on? What is a meaningful human life?*
 
-But every seeker today has to flow through platforms designed to capture attention not cultivate awakening. A seeker searches for truth and gets ranked results by ad revenue. A teacher with thirty years of depth gets buried under someone with thirty days of marketing. A spiritual group's entire relationship with its own members passes through companies that profit from distraction.
+That is changing.
 
-YouTube serves ads before discourses on detachment. Facebook's algorithm buries a teacher's explanation under high-engagement outrage. WhatsApp groups devolve into forwarded good-morning images. None of these are broken. They just weren't built for this.
+More people than ever before now have enough distance from basic survival to encounter a deeper question: *Is this all there is?*
+
+But today, seekers are forced to move through platforms designed for attention capture, not awakening.
+
+A seeker searches for truth and gets ranked results shaped by advertising, popularity, and engagement. A teacher with decades of depth can be buried under someone with better marketing. A spiritual or philosophical community often has to depend on tools that were built for distraction, not reflection.
+
+These platforms are not necessarily broken. They were just not built for this purpose.
 
 ## What K4M2A is
 
-K4M2A is open-source platform that lets any individual or group build, run and promote their own apps that support in paving the way for humanity to embrace collective awakening.
+K4M2A is an open-source ecosystem for building digital infrastructure that supports consciousness development, inner transformation, philosophical inquiry, and collective awakening.
+
+The goal is to help individuals, teachers, and communities build and run tools that are not optimized for addiction, outrage, or passive consumption, but for reflection, learning, community, and human development.
+
+CoSeeker is one current application within the K4M2A ecosystem.
+
+Over time, K4M2A may include multiple open-source apps, platforms, learning systems, community tools, research projects, and governance frameworks.
+
+## Current focus
+
+We are currently working on CoSeeker: an open-source social app for seekers, teachers, philosophical communities, and consciousness development.
+
+CoSeeker is being developed as an alternative to engagement-driven social platforms. It is designed to support healthier discovery, safer communities, deeper learning, and more meaningful connection.
 
 ## Get involved
 
-**Build** — If you're an engineer who wants to build technology for enlightenment instead of engagement, [check the repos](https://github.com/orgs/k4m2a/repositories) and [join the discussions](https://github.com/orgs/k4m2a/discussions).
+**Build** — If you are an engineer, designer, researcher, or technical contributor who wants to build technology for consciousness development instead of engagement maximization, explore the repositories and open issues.
 
-**Bring your community** — If you lead a spiritual or philosophical group and this resonates, reach out. We're looking for communities ready to run their own instance.
+**Bring your community** — If you lead or belong to a spiritual, philosophical, educational, or human-development community, we want to understand what kind of digital infrastructure your community actually needs.
 
-**Think with us** — Our [GitHub Discussions](https://github.com/orgs/k4m2a/discussions) are where design decisions get made in the open. No feature is shipped without being thought through publicly first.
+**Think with us** — K4M2A is being developed in the open. Product decisions, design principles, governance questions, and technical tradeoffs should be discussed publicly wherever possible.
+
+We are building open-source infrastructure for reflection, learning, community, and collective awakening.
